@@ -1,7 +1,8 @@
 {
   "name": "landbot",
-  "description": "Build and publish AI agents and chatbots in Landbot from your coding agent — qualify leads, book meetings and answer customer questions, on your site and on WhatsApp.",
-  "version": "0.10.1",
+  "displayName": "AI Chatbot Builder by Landbot",
+  "description": "Build website and WhatsApp chatbots for lead generation and customer support. Create a lead gen agent, book meetings, hand off to a shared inbox and plan WhatsApp broadcasts.",
+  "version": "0.10.2",
   "author": {
     "name": "Landbot",
     "url": "https://landbot.io"
@@ -15,16 +16,18 @@
   "termsOfServiceUrl": "https://landbot.io/terms-conditions",
   "keywords": [
     "landbot",
-    "ai-agent",
     "chatbot",
-    "conversion-agent",
+    "chatbot-builder",
+    "lead-gen-agent",
+    "website-chatbot",
+    "whatsapp",
+    "whatsapp-chatbot",
+    "lead-generation",
     "lead-qualification",
     "customer-support",
-    "faq",
+    "shared-inbox",
+    "whatsapp-broadcasting",
     "meeting-booking",
-    "lead-generation",
-    "whatsapp",
-    "web-chat",
-    "mcp"
+    "conversational-forms"
   ]
 }
