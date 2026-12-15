@@ -1,27 +1,28 @@
-# Landbot skills for coding agents
+# Landbot for Claude, Codex and Cursor
 
-Describe a conversation to Claude, Codex or Cursor; get a published Landbot bot with your own look, on a URL you can share or embed. The agent builds the flow through the Landbot MCP server, publishes when you say so, styles the web chat and checks the result on the live share URL.
+Build website and WhatsApp chatbots for lead generation and customer support. Create a lead gen agent, book meetings, hand off to a shared inbox and plan WhatsApp broadcasts. Test your draft and publish when you’re ready.
 
-What people build with it: lead-qualification bots, one-question-at-a-time forms, product configurators that end in a quote request, step-by-step lessons, AI assistants that answer from your docs and hand over to a human. Every one of them keeps Landbot's builder, inbox, integrations and WhatsApp channel underneath.
+[Try a website chatbot example](plugins/landbot/README.md#try-a-lead-generation-chatbot) or [explore booking, shared inbox handoff and WhatsApp broadcasting](plugins/landbot/README.md#what-else-can-you-build).
 
-One plugin, `landbot`, with one skill, also called `landbot`. It connects your agent to the Landbot MCP server and tells it which of the server's guides to read before each step:
+The `landbot` skill helps you finish a specific project. It follows current guidance from the Landbot MCP server. Examples include the following guides.
 
 | Guide | What the agent learns from it |
 |---|---|
 | `build` | The order of a build, the bot to build when you just say "show me", where the blocks go on the canvas, and what the visitor's chat does that the block catalog does not say. |
+| `look` | How to start from a Landbot template and adapt it to your business. |
 | `style` | How to turn "make it look like our site / dark / like a form" into one Custom CSS block for the web chat, keep the visitor's Back button, and check the look where visitors get it. |
 | `style-messaging`, `style-steps` | Two ready-made behaviours that go beyond CSS: a messaging-app chat (reply buttons inside the bubble, times, "typing…") and a step form (progress bar, "2 of 5", letter keys). They are Custom JS; the chat works without them. |
 | `hand-back` | The yes to ask for before publishing, what to hand back (the builder link, the share URL and a plain description of the conversation), and how to try the bot on every branch. |
 
 The guides live on the server and the agent reads them with the server's `get_guide` tool, so they change without a plugin update and reach every agent connected to the server, with or without this plugin.
 
-Requirements: a Landbot account (free to create) and a coding agent that connects to remote MCP servers.
+You need a Landbot account and a supported app.
 
 ## Install
 
-Pick your agent.
+**Claude Chat and Cowork.** In Plugins, search for Landbot and add **AI Chatbot Builder by Landbot**. Open Connectors on its page and connect Landbot if prompted. Sign in to the intended workspace and start a new conversation. For repository installs, choose your app below.
 
-**Claude desktop app, Code tab (recommended), no terminal.** Open **Customize › Plugins**, choose **Add marketplace**, paste `landbot-org/landbot-ai-skills`, then install **landbot**, and describe your bot in a new session in the Code tab. There the agent can open your chat in the app's built-in browser, beside the conversation, and talk to the published bot on every branch, at desktop and phone width. (Cowork runs the plugin too; it has no browser pane, and it is not tested end to end yet.)
+**Claude desktop app, Code tab, no terminal.** Open **Plugins**, choose **Add marketplace**, paste `landbot-org/landbot-ai-skills`, then install **landbot**, and describe your bot in a new session in the Code tab. There the agent can open your chat in the app's built-in browser, beside the conversation, and talk to the published bot on every branch, at desktop and phone width. (Cowork runs the plugin too; it has no browser pane, and it is not tested end to end yet.)
 
 **Claude Code (terminal).** Your agent can run these itself; you can also type them:
 
@@ -65,7 +66,7 @@ git clone https://github.com/landbot-org/landbot-ai-skills && landbot-ai-skills/
 
 Then add `https://mcp.landbot.io/mcp` as a remote MCP server in Cursor's MCP settings.
 
-The skill prints its version (`landbot 0.10.1`) the first time it runs. If you see an older number, or `landbot-flows`, an earlier copy is still installed; remove it (`claude plugin uninstall`, or delete the folder `install.sh` printed) so only one is left.
+The skill prints its version on first use. This repository version prints `landbot 0.10.2`. The Claude directory may serve an earlier approved release while a newer one is under review. If you see two versions, check which installation you want to keep before removing a duplicate.
 
 ## Signing in
 
@@ -73,15 +74,13 @@ The first time the agent uses Landbot, your browser opens Landbot's sign-in and 
 
 ## First bot
 
-> Build a lead-qualification bot for `<your site>`: greet, ask name, email and company size, tell companies over 50 people a person will follow up, thank the rest. Publish it and give me the builder link and the share URL.
+> Build a website chatbot for my agency. Ask visitors about their project and company size. For companies with more than 50 people, ask for a work email and offer a call. Thank everyone else. Give me a test link and stop before publishing.
 
-The agent builds the bot and styles it before anything is live, then asks once before publishing it. On a bot you already had, it asks before every change. It ends with the builder link, the share URL and a plain description of the conversation.
-
-Then: "make it look like `<your site>`". On a bot that was never published the look applies at once; on a published one it goes to the bot's draft, and reaches visitors the next time the bot is published.
+Try both paths. Ask for changes to the questions or the look of the chat. When you approve publication, the agent gives you the builder link and the share URL. For an existing bot, the agent asks before each change. Styling changes to a published web chat reach visitors the next time you publish.
 
 ## Embed
 
-Share → Embed in the builder gives you the snippet. Paste it on any page.
+After publishing, open Share → Embed in the builder. Add the snippet to your chosen page, then check the chat there as a visitor. For WhatsApp broadcasting, prepare your reply bot here and send from [Landbot Campaigns](https://help.landbot.io/article/8fdv9gugrj-whats-app-campaigns).
 
 ## Updates
 
