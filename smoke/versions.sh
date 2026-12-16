@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # plugin.json holds the plugin version; marketplace.json must not declare one (Claude Code and Codex
 # both read it from plugin.json). Every other place the repo states it must carry the same value:
-# the SKILL.md (metadata and the first line it tells the user to print) and the docs that quote it.
+# the SKILL.md (metadata and the version it gives when asked) and the docs that quote it.
 # Exits 1 when any of them disagrees or is missing.
 set -uo pipefail
 HERE="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.." && pwd)"

@@ -65,6 +65,7 @@ The plugin is available in Claude Chat, Cowork and Claude Code. Available featur
 
 - A new bot stays in draft until you authorize publishing. For a bot you already had, the plugin asks before every change.
 - On a published bot, changes to the web chat's look go to the bot's draft, and reach visitors the next time the bot is published.
+- If a step is still open, the agent may offer up to two later checks of the bot, each a scheduled task in your app that runs once. It creates them only if you say yes. A check reads the bot and reports to you; its instructions tell it not to change, publish or message anyone.
 - It acts only with the access you allowed at sign-in, and you can sign out at any time.
 
 ## Where data goes
