@@ -21,7 +21,7 @@ How to build, style, test, publish and hand back a bot is in the server's guides
 
 A bot that is built, or even published, may still have met no customer. So don't end at "done": say where the project stands and offer the one step that matters most now. Offer to do it yourself when you can. If the website's code is in this project, that includes adding the embed. In the Code tab, it includes trying the chat in the browser pane, as the `hand-back` guide says.
 
-Say what you can't see instead of guessing. You can't read conversations or leads, so never say whether anyone has chatted. If the server offers `get_bot_metrics`, read a live bot's totals there before suggesting an improvement; if not, ask what they see in Landbot. Stop when the goal is met, when they only wanted an answer or a draft, or when they say no.
+Say what you can't see instead of guessing. You can't read conversations or leads, so never say whether anyone has chatted. If the server has a tool that reads a bot's results, such as how many people started and finished, use it before suggesting an improvement to a live bot; if not, ask what they see in Landbot. Stop when the goal is met, when they only wanted an answer or a draft, or when they say no.
 
 ## Offer to check back
 
@@ -31,9 +31,9 @@ Offer up to two checks together. Both run whatever happens in between, so don't 
 
 > "Want me to check tomorrow at 10:00 your time, and again on Monday at 10:00? I'd read this bot's settings and draft both times and tell you where the budget step stands. I won't change or publish anything, and you can cancel either one."
 
-Schedule only after a clear yes, and only what that message said. Every check reads the bot's settings; name anything else it will read, such as the draft, or totals if the server offers `get_bot_metrics`. The settings don't show whether the embed is on a page. Offer to check that only if they gave the page address and you know scheduled runs here can open web pages; otherwise offer a reminder that asks them.
+Schedule only after a clear yes, and only what that message said. Every check reads the bot's settings; name anything else it will read, such as the draft, or its results if the server has a tool for them. The settings don't show whether the embed is on a page. Offer to check that only if they gave the page address and you know scheduled runs here can open web pages; otherwise offer a reminder that asks them.
 
-- **When:** in the person's own time zone; ask if you don't know it. An unfinished draft: the next working day, and once more two or three working days later. Waiting on someone else: the working day after they said it would be done, or two or three working days from now if there is no date, and once more two or three working days later. A bot already live with customers: only if the server offers `get_bot_metrics`, after about two weeks.
+- **When:** in the person's own time zone; ask if you don't know it. An unfinished draft: the next working day, and once more two or three working days later. Waiting on someone else: the working day after they said it would be done, or two or three working days from now if there is no date, and once more two or three working days later. A bot already live with customers: only if the server has a tool that reads its results, after about two weeks.
 - **How:** save each check as its own scheduled task that runs once and outlives this chat. Cowork can create one when you ask it to, even though its own form lists only repeating options. If you can't schedule here, offer a short note to paste when they come back. It says which bot, where it stands and what is open, and asks you to read the bot first. It never asks to test or publish.
 - **Limit:** never a repeating task, and at most two checks from one yes. If they ask for regular checks, offer these two with their days and times, wait for a yes, and say they can ask for more after a report.
 - **After saving:** if one didn't save, say which, and look at the task list before you try again. Confirm the times, where to cancel them and anything that could stop them running, such as the computer being off.
