@@ -21,13 +21,11 @@ Try “I need a new website this month.” The lead gen agent should ask for an 
 
 ## What else can you build?
 
-These examples use fictional brands and sample data. The first two images are conversation mockups. The third is a preview captured from a Landbot demo.
+These examples use fictional brands and sample data. [See the two conversation mockups and the Landbot demo preview on GitHub](https://github.com/landbot-org/landbot-ai-skills/blob/main/docs/chatbot-examples/README.md).
 
 ### WhatsApp customer support at Wrenfold Outfitters
 
 A shopper asks whether a jacket is ready to collect. The bot checks the sample order and offers directions or pickup instructions.
-
-![Wrenfold Outfitters WhatsApp mockup showing a jacket ready at Maple Square, with directions and pickup details.](assets/wrenfold-whatsapp.png)
 
 For live order updates, connect your store and verify the shopper before sharing order details. Test on your phone from the Landbot builder. Connect a WhatsApp number in Landbot before going live.
 
@@ -35,15 +33,11 @@ For live order updates, connect your store and verify the shopper before sharing
 
 A finance team spends days combining six companies’ figures in Excel. The chatbot asks how the team works today and offers a demo tailored to its reporting needs.
 
-![Sumwick Ledger website mockup qualifying a finance team and offering a demo or another question.](assets/sumwick-website.png)
-
 Connect Calendly in Landbot to offer available meeting times on your website.
 
 ### Home insurance quotes at Hearthmoor
 
 A visitor chooses a flat or a house to start a quote. Try asking Claude to add a third property type and change the next question based on the answer.
-
-![Hearthmoor home insurance demo with illustrated choices for a flat or a house and a sample monthly price.](assets/hearthmoor-home-insurance.png)
 
 ### More ideas to try
 
