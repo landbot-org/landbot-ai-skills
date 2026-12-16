@@ -1,12 +1,12 @@
 # Contributing
 
-One plugin, `plugins/landbot/`, with one skill, `plugins/landbot/skills/landbot/`: a `SKILL.md` and `agents/openai.yaml` for Codex. The skill connects the agent to the Landbot MCP server and tells it which of the server's guides to read; how to build, style, try and hand back a bot is in those guides, which the server serves with `get_guide`. The plugin manifest is `plugins/landbot/.claude-plugin/plugin.json` and the Landbot MCP server is declared in `plugins/landbot/.mcp.json`; the marketplace index is `.claude-plugin/marketplace.json` (Codex reads the same file). The Cursor files, `plugins/landbot/.cursor-plugin/plugin.json` and `.cursor-plugin/marketplace.json`, are derived from those two. How they are kept in sync, and how the version is set and bumped, is under [Versions](#versions).
+One plugin, `plugins/landbot/`, with one skill, `plugins/landbot/skills/landbot/`: a `SKILL.md` and `agents/openai.yaml` for Codex. The skill connects the agent to the Landbot MCP server and tells it to read the server's guides and to keep a project moving after each step; how to build, style, try and hand back a bot is in those guides, which the server serves with `get_guide`. The plugin manifest is `plugins/landbot/.claude-plugin/plugin.json` and the Landbot MCP server is declared in `plugins/landbot/.mcp.json`; the marketplace index is `.claude-plugin/marketplace.json` (Codex reads the same file). The Cursor files, `plugins/landbot/.cursor-plugin/plugin.json` and `.cursor-plugin/marketplace.json`, are derived from those two. How they are kept in sync, and how the version is set and bumped, is under [Versions](#versions).
 
 Rules:
 
 - **Everything goes through the Landbot MCP server.** No script calls Landbot's API and nothing asks for a token. A capability the server lacks is asked of the server, not worked around here.
 - **No bundled knowledge.** The catalog, the schemas and the guides come from the server at run time. A change to how a bot is built, styled, tried or handed back goes to the server's guides or tools, not into the skill.
-- Keep the `SKILL.md` to connecting the server and pointing at its guides.
+- Keep the `SKILL.md` to connecting the server, pointing at its guides, and keeping a project moving with what the agent's app offers: saying where it stands, offering the next step, offering a scheduled check, and trying the bot in the app's browser.
 - `allowed-tools` pre-approves reads only: the Landbot MCP server's read tools, named `mcp__plugin_landbot_landbot__<tool>` in Claude Code. Anything that writes to a bot or web chat must keep prompting.
 - Test on a brand that is not a customer's before opening a pull request, and say in the PR which environment you tested against.
 - CI runs `claude plugin validate --strict` on both manifests and `scripts/sync-manifests --check`, then `smoke/versions.sh`, on every pull request and on `main`. On every pull request it also runs `smoke/pr-title.sh` on the title and `smoke/version-bump.sh` against `main`. All of it must be green before merge. To run the same checks locally: `claude plugin validate --strict . && claude plugin validate --strict plugins/landbot && scripts/sync-manifests --check && smoke/versions.sh`.
@@ -17,7 +17,7 @@ The plugin is the unit that Claude Code and Codex install and update, so it carr
 
 The same value is repeated, and must match, in:
 
-- the `SKILL.md`: `metadata.version` and the "First line" it tells the agent to print;
+- the `SKILL.md`: `metadata.version` and the version it tells the agent to give when asked;
 - the version quoted in `README.md` and `skills.md`.
 
 `smoke/versions.sh` checks all of them.

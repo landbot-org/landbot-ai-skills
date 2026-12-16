@@ -4,7 +4,7 @@ Build website and WhatsApp chatbots for lead generation and customer support. Cr
 
 [Try a website chatbot example](plugins/landbot/README.md#try-a-lead-generation-chatbot) or [explore booking, shared inbox handoff and WhatsApp broadcasting](plugins/landbot/README.md#what-else-can-you-build).
 
-The `landbot` skill helps you finish a specific project. It follows current guidance from the Landbot MCP server. Examples include the following guides.
+The `landbot` skill helps you finish a specific project: it tells you where the bot stands, offers the next step, and can offer to check back later if a step stays open. It follows current guidance from the Landbot MCP server. Examples include the following guides.
 
 | Guide | What the agent learns from it |
 |---|---|
@@ -66,7 +66,7 @@ git clone https://github.com/landbot-org/landbot-ai-skills && landbot-ai-skills/
 
 Then add `https://mcp.landbot.io/mcp` as a remote MCP server in Cursor's MCP settings.
 
-The skill prints its version on first use. This repository version prints `landbot 0.10.3`. The Claude directory may serve an earlier approved release while a newer one is under review. If you see two versions, check which installation you want to keep before removing a duplicate.
+Ask the agent which version of the Landbot skill is running. This repository version answers `landbot 0.11.0`. The Claude directory may serve an earlier approved release while a newer one is under review. If you see two versions, check which installation you want to keep before removing a duplicate.
 
 ## Signing in
 

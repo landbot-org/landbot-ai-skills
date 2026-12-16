@@ -2,7 +2,7 @@
 
 This is the privacy policy of the **landbot** plugin for coding agents (the `landbot` skill in this repository). It describes what the plugin reads on your machine, what it stores, what it sends and to whom. It applies to the plugin only. What Landbot does with the data that reaches its services is covered by Landbot's [Privacy Policy](https://landbot.io/privacy-policy), which applies to your Landbot account whether or not you use this plugin.
 
-Last updated: 2026-11-03. The policy is versioned with the repository; its history is the file's Git history.
+Last updated: 2026-12-16. The policy is versioned with the repository; its history is the file's Git history.
 
 ## The short version
 
@@ -30,6 +30,8 @@ Nothing is sent to Anthropic, OpenAI, Cursor, or to Landbot beyond the requests 
 ## What your coding agent sees
 
 Everything the Landbot tools answer, such as bot definitions, share URLs and block names, becomes part of your conversation with your coding agent (Claude, Codex or Cursor) and is handled under that provider's terms.
+
+If you say yes to a later check, your agent's app saves a scheduled task with what the check needs: the bot's name and id, what it is for and who it is meant for, the step that is still open, a few facts about the bot to compare with and, if you gave one, the address of the page to look at. That app keeps the task and its results under that provider's terms, and you can delete them there.
 
 ## Children
 
