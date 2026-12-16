@@ -66,7 +66,7 @@ git clone https://github.com/landbot-org/landbot-ai-skills && landbot-ai-skills/
 
 Then add `https://mcp.landbot.io/mcp` as a remote MCP server in Cursor's MCP settings.
 
-The skill prints its version on first use. This repository version prints `landbot 0.10.2`. The Claude directory may serve an earlier approved release while a newer one is under review. If you see two versions, check which installation you want to keep before removing a duplicate.
+The skill prints its version on first use. This repository version prints `landbot 0.10.3`. The Claude directory may serve an earlier approved release while a newer one is under review. If you see two versions, check which installation you want to keep before removing a duplicate.
 
 ## Signing in
 
