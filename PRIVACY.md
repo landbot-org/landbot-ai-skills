@@ -11,6 +11,7 @@ The plugin is a set of instructions that runs inside your coding agent. The agen
 ## What the plugin reads on your machine
 
 - **Files you name**, such as a CSS file you ask it to apply to a web chat.
+- **The list of tasks saved in your agent's app**, before it offers or saves a later check.
 - Nothing else: no environment variables, browser data or credentials.
 
 ## What it stores on your machine
@@ -31,7 +32,7 @@ Nothing is sent to Anthropic, OpenAI, Cursor, or to Landbot beyond the requests 
 
 Everything the Landbot tools answer, such as bot definitions, share URLs and block names, becomes part of your conversation with your coding agent (Claude, Codex or Cursor) and is handled under that provider's terms.
 
-If you say yes to later checks, your agent's app saves a scheduled task for each one with what the check needs: the bot's id and usually its name, what it is for and who it is meant for, the step that is still open, a few facts about the bot to compare with and, if you gave one, the address of the page to look at. That app keeps the tasks and their results under that provider's terms, and you can delete them there.
+Before it offers or saves later checks, the agent looks at the list of tasks saved in its app, to see whether any are for the same bot. If you say yes to later checks, your agent's app saves a scheduled task for each one with what the check needs: the bot's id and usually its name, what it is for and who it is meant for, the step that is still open, a few facts about the bot to compare with and, if you gave one, the address of the page to look at. If a check looks at that page, the app opens it, so the website receives a visit. That app keeps the tasks and their results under that provider's terms, and you can delete them there.
 
 ## Children
 

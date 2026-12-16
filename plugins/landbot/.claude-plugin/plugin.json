@@ -2,7 +2,7 @@
   "name": "landbot",
   "displayName": "AI Chatbot Builder by Landbot",
   "description": "Build website and WhatsApp chatbots for lead generation and customer support. Create a lead gen agent, book meetings, hand off to a shared inbox and plan WhatsApp broadcasts.",
-  "version": "0.11.0",
+  "version": "0.11.1",
   "author": {
     "name": "Landbot",
     "url": "https://landbot.io"
