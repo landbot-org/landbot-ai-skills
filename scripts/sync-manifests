@@ -17,11 +17,14 @@ MCP=plugins/landbot/.mcp.json
 # them. So only the listed keys are copied and an absent value is dropped, never written as null.
 NONULL='def nonull: with_entries(select(.value != null));'
 
+# The agent in Cursor can run any model, so its descriptions do not say that Claude builds the bot.
+ANY_AGENT='def any_agent: if . then sub("Claude builds it"; "your agent builds it") else . end;'
+
 # Claude Code reads the plugin's MCP servers from .mcp.json by name; Cursor reads them from the path in mcpServers.
 cursor_plugin() {
   local mcp=null; [ -f "$MCP" ] && mcp='"./.mcp.json"'
-  jq --argjson mcp "$mcp" "$NONULL"'{
-    name, version, description,
+  jq --argjson mcp "$mcp" "$NONULL$ANY_AGENT"'{
+    name, version, description: (.description | any_agent),
     author: (.author | if . then {name, email} | nonull else null end),
     homepage, repository, license, keywords,
     mcpServers: $mcp
@@ -29,11 +32,11 @@ cursor_plugin() {
 }
 
 cursor_marketplace() {
-  jq "$NONULL"'{
+  jq "$NONULL$ANY_AGENT"'{
     name,
     owner: (.owner | if . then {name, email} | nonull else null end),
     metadata: ({description: (.description // .metadata.description)} | nonull),
-    plugins: [.plugins[] | {name, source: (.source | ltrimstr("./")), description} | nonull]
+    plugins: [.plugins[] | {name, source: (.source | ltrimstr("./")), description: (.description | any_agent)} | nonull]
   } | if .metadata == {} then del(.metadata) else . end | nonull' "$MKT"
 }
 
