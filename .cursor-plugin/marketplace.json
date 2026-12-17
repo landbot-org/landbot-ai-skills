@@ -10,7 +10,7 @@
     {
       "name": "landbot",
       "source": "plugins/landbot",
-      "description": "Build no-code AI chatbots and agents for your website and WhatsApp. Describe what you need and Claude builds it in Landbot. Nothing goes live until you say so.\n\n• Lead generation: capture leads, ask qualification questions and pass the good ones to sales.  \n• Appointment booking: let visitors book meetings inside the chat.  \n• Customer support: answer FAQs and hand off to live chat in a shared inbox.  \n• Website: add a chat widget to your site or online store, or swap a form for a conversational form.  \n• WhatsApp: build a WhatsApp bot and plan broadcasts.\n\nTry: \"Use Landbot to build a chatbot for my pricing page that asks visitors what they need, qualifies them and takes the email of good leads.\""
+      "description": "Build no-code AI chatbots and agents for your website and WhatsApp. Describe what you need and your agent builds it in Landbot. Nothing goes live until you say so.\n\n• Lead generation: capture leads, ask qualification questions and pass the good ones to sales.  \n• Appointment booking: let visitors book meetings inside the chat.  \n• Customer support: answer FAQs and hand off to live chat in a shared inbox.  \n• Website: add a chat widget to your site or online store, or swap a form for a conversational form.  \n• WhatsApp: build a WhatsApp bot and plan broadcasts.\n\nTry: \"Use Landbot to build a chatbot for my pricing page that asks visitors what they need, qualifies them and takes the email of good leads.\""
     }
   ]
 }
